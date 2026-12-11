@@ -1,4 +1,4 @@
-# Korzgun
+![Korzgun](./assets/korzgun-banner.svg)
 
 Autonomous AI systems, local-first Apple Silicon media pipelines, and deterministic risk engineering.
 
